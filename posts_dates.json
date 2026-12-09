@@ -1246,5 +1246,13 @@
   {
     "url": "https://hw.glich.co/p/how-zerodha-generates-1-5-million-pdfs-in-25-minutes",
     "publishDate": "2026-12-02T00:00:00"
+  },
+  {
+    "url": "https://hw.glich.co/p/why-cursor-stopped-trusting-public-ai-benchmarks-and-built-cursorbench",
+    "publishDate": "2026-12-09T00:00:00"
+  },
+  {
+    "url": "https://hw.glich.co/p/amazon-aurora-database-branching-test-production-safely",
+    "publishDate": "2026-12-09T00:00:00"
   }
 ]
